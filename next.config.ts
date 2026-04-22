@@ -1,0 +1,9 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+    // App Router বন্ধ করার জন্য এই লাইনটি যোগ করুন
+    experimental: {
+        appDir: false,
+    },
+}
+
+module.exports = nextConfig
