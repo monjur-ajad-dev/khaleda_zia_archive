@@ -209,7 +209,7 @@ const HomePage = () => {
                         <div className="flex flex-col md:flex-row justify-center items-center gap-12 md:gap-20">
                             <div className="flex flex-col items-center">
                                 <span className="text-xs font-black uppercase tracking-widest text-slate-500 mb-2">ডোমেইন রেজিষ্ট্রেশন</span>
-                                <span className="text-2xl font-black gold-gradient-text">২২ এপ্রিল, ২০২৬</span>
+                                <span className="text-2xl font-black gold-gradient-text">৩০শে ডিসেম্বর, ২০২৫</span>
                             </div>
                             <div className="hidden md:block w-px h-16 bg-white/10"></div>
                             <div className="flex flex-col items-center">
