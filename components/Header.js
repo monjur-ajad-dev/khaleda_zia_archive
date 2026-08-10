@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/router';
+import { navLinks, headerCta, siteMeta } from '../data';
 
 const Header = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -26,14 +27,6 @@ const Header = () => {
         };
     }, [isMenuOpen]);
 
-    const navLinks = [
-        { name: 'হোম', path: '/', icon: '🏠' },
-        { name: 'জীবনী', path: '/biography', icon: '📖' },
-        { name: 'রাজনৈতিক জীবন', path: '/political-career', icon: '⚖️' },
-        { name: 'গ্যালারি', path: '/gallery', icon: '🖼️' },
-        { name: 'সংবাদ', path: '/news', icon: '📰' },
-    ];
-
     return (
         <header className={`fixed top-0 left-0 right-0 z-[1000] transition-all duration-500 ease-out ${isScrolled ? 'py-2 bg-white/95 backdrop-blur-2xl shadow-lg border-b border-black/5' : 'py-4'}`}>
             <div className="container">
@@ -41,11 +34,11 @@ const Header = () => {
                     {/* Brand */}
                     <Link href="/" className="flex items-center gap-3 group no-underline">
                         <div className="text-3xl filter drop-shadow-[0_0_10px_rgba(212,175,55,0.3)] transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
-                            🏛️
+                            {siteMeta.brandEmoji}
                         </div>
                         <div className="flex flex-col leading-none">
-                            <span className={`text-sm font-black tracking-[2px] uppercase transition-colors ${isScrolled ? 'text-royal' : 'text-white'}`}>আর্কাইভ</span>
-                            <span className="text-[10px] font-bold uppercase gold-gradient-text">খালেদা জিয়া</span>
+                            <span className={`text-sm font-black tracking-[2px] uppercase transition-colors ${isScrolled ? 'text-royal' : 'text-white'}`}>{siteMeta.brandLabel}</span>
+                            <span className="text-[10px] font-bold uppercase gold-gradient-text">{siteMeta.brandSubLabel}</span>
                         </div>
                     </Link>
 
@@ -74,8 +67,8 @@ const Header = () => {
 
                     {/* Actions */}
                     <div className="flex items-center gap-4">
-                        <Link href="/biography" className="hidden sm:flex relative items-center justify-center px-6 py-2.5 bg-gradient-to-r from-gold-dark via-gold to-gold-light text-black rounded-full text-xs font-black uppercase tracking-widest transition-all duration-300 hover:scale-105 hover:shadow-[0_10px_20px_rgba(212,175,55,0.4)] shimmer-gold no-underline">
-                            আর্কাইভ দেখুন
+                        <Link href={headerCta.path} className="hidden sm:flex relative items-center justify-center px-6 py-2.5 bg-gradient-to-r from-gold-dark via-gold to-gold-light text-black rounded-full text-xs font-black uppercase tracking-widest transition-all duration-300 hover:scale-105 hover:shadow-[0_10px_20px_rgba(212,175,55,0.4)] shimmer-gold no-underline">
+                            {headerCta.label}
                         </Link>
                         
                         <button 

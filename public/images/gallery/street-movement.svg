@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-label="রাজপথের আপসহীন সংগ্রাম ও কারাবরণ">
+  <title>রাজপথের আপসহীন সংগ্রাম ও কারাবরণ</title>
+  <desc>প্রতীকী চিত্র — মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন।</desc>
+  <defs>
+    <linearGradient id="bgstreetmovement" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1c4e"/>
+      <stop offset="55%" stop-color="#152a6b"/>
+      <stop offset="100%" stop-color="#050b1f"/>
+    </linearGradient>
+    <linearGradient id="goldstreetmovement" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8860b"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f1d279"/>
+    </linearGradient>
+    <radialGradient id="orbstreetmovement" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="veilstreetmovement" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050b1f" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050b1f" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1000" fill="url(#bgstreetmovement)"/>
+
+  <g transform="rotate(61 600 500)" opacity="0.16">
+    <circle cx="600" cy="500" r="300" fill="none" stroke="#d4af37" stroke-width="2"/>
+    <circle cx="600" cy="500" r="430" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+    <circle cx="600" cy="500" r="560" fill="none" stroke="#d4af37" stroke-width="1"/>
+    <line x1="0" y1="500" x2="1200" y2="500" stroke="#d4af37" stroke-width="1"/>
+    <line x1="600" y1="0" x2="600" y2="1000" stroke="#d4af37" stroke-width="1"/>
+  </g>
+
+  <circle cx="504" cy="332" r="360" fill="url(#orbstreetmovement)"/>
+  <rect y="440" width="1200" height="560" fill="url(#veilstreetmovement)"/>
+
+  <text x="80" y="185" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="140" opacity="0.92">⛓️</text>
+
+  <rect x="80" y="240" rx="26" ry="26" width="330" height="52" fill="#d4af37" fill-opacity="0.16" stroke="#d4af37" stroke-opacity="0.45"/>
+  <text x="245" y="274" text-anchor="middle" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" font-weight="700" fill="#f1d279">রাজনৈতিক</text>
+
+  <text x="80" y="648" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="86" font-weight="800" fill="url(#goldstreetmovement)">আন্দোলন</text>
+
+    <text x="80" y="738" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">রাজপথের আপসহীন সংগ্রাম ও</text>
+    <text x="80" y="800" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">কারাবরণ</text>
+
+  <line x1="80" y1="860" x2="1120" y2="860" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="80" y="912" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" fill="#ffffff" fill-opacity="0.55">প্রতীকী চিত্র · মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন</text>
+  <text x="1120" y="912" text-anchor="end" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="24" font-weight="700" fill="#d4af37" letter-spacing="3">খালেদা জিয়া আর্কাইভ</text>
+</svg>

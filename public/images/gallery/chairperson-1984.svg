@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1180" viewBox="0 0 1200 1180" role="img" aria-label="বিএনপি চেয়ারপার্সন হিসেবে প্রথম কার্যদিবস (১৯৮৪)">
+  <title>বিএনপি চেয়ারপার্সন হিসেবে প্রথম কার্যদিবস (১৯৮৪)</title>
+  <desc>প্রতীকী চিত্র — মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন।</desc>
+  <defs>
+    <linearGradient id="bgchairperson1984" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1c4e"/>
+      <stop offset="55%" stop-color="#152a6b"/>
+      <stop offset="100%" stop-color="#050b1f"/>
+    </linearGradient>
+    <linearGradient id="goldchairperson1984" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8860b"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f1d279"/>
+    </linearGradient>
+    <radialGradient id="orbchairperson1984" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="veilchairperson1984" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050b1f" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050b1f" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1180" fill="url(#bgchairperson1984)"/>
+
+  <g transform="rotate(43 600 590)" opacity="0.16">
+    <circle cx="600" cy="590" r="300" fill="none" stroke="#d4af37" stroke-width="2"/>
+    <circle cx="600" cy="590" r="430" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+    <circle cx="600" cy="590" r="560" fill="none" stroke="#d4af37" stroke-width="1"/>
+    <line x1="0" y1="590" x2="1200" y2="590" stroke="#d4af37" stroke-width="1"/>
+    <line x1="600" y1="0" x2="600" y2="1180" stroke="#d4af37" stroke-width="1"/>
+  </g>
+
+  <circle cx="372" cy="256" r="360" fill="url(#orbchairperson1984)"/>
+  <rect y="620" width="1200" height="560" fill="url(#veilchairperson1984)"/>
+
+  <text x="80" y="185" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="140" opacity="0.92">👑</text>
+
+  <rect x="80" y="240" rx="26" ry="26" width="330" height="52" fill="#d4af37" fill-opacity="0.16" stroke="#d4af37" stroke-opacity="0.45"/>
+  <text x="245" y="274" text-anchor="middle" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" font-weight="700" fill="#f1d279">রাজনৈতিক</text>
+
+  <text x="80" y="828" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="86" font-weight="800" fill="url(#goldchairperson1984)">১৯৮৪</text>
+
+    <text x="80" y="918" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">বিএনপি চেয়ারপার্সন হিসেবে</text>
+    <text x="80" y="980" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">প্রথম কার্যদিবস (১৯৮৪)</text>
+
+  <line x1="80" y1="1040" x2="1120" y2="1040" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="80" y="1092" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" fill="#ffffff" fill-opacity="0.55">প্রতীকী চিত্র · মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন</text>
+  <text x="1120" y="1092" text-anchor="end" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="24" font-weight="700" fill="#d4af37" letter-spacing="3">খালেদা জিয়া আর্কাইভ</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="স্বৈরাচার বিরোধী গণআন্দোলনের নেতৃত্ব (১৯৮০-এর দশক)">
+  <title>স্বৈরাচার বিরোধী গণআন্দোলনের নেতৃত্ব (১৯৮০-এর দশক)</title>
+  <desc>প্রতীকী চিত্র — মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন।</desc>
+  <defs>
+    <linearGradient id="bgantiautocracymovement" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1c4e"/>
+      <stop offset="55%" stop-color="#152a6b"/>
+      <stop offset="100%" stop-color="#050b1f"/>
+    </linearGradient>
+    <linearGradient id="goldantiautocracymovement" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8860b"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f1d279"/>
+    </linearGradient>
+    <radialGradient id="orbantiautocracymovement" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="veilantiautocracymovement" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050b1f" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050b1f" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bgantiautocracymovement)"/>
+
+  <g transform="rotate(25 600 450)" opacity="0.16">
+    <circle cx="600" cy="450" r="300" fill="none" stroke="#d4af37" stroke-width="2"/>
+    <circle cx="600" cy="450" r="430" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+    <circle cx="600" cy="450" r="560" fill="none" stroke="#d4af37" stroke-width="1"/>
+    <line x1="0" y1="450" x2="1200" y2="450" stroke="#d4af37" stroke-width="1"/>
+    <line x1="600" y1="0" x2="600" y2="900" stroke="#d4af37" stroke-width="1"/>
+  </g>
+
+  <circle cx="240" cy="180" r="360" fill="url(#orbantiautocracymovement)"/>
+  <rect y="340" width="1200" height="560" fill="url(#veilantiautocracymovement)"/>
+
+  <text x="80" y="185" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="140" opacity="0.92">✊</text>
+
+  <rect x="80" y="240" rx="26" ry="26" width="330" height="52" fill="#d4af37" fill-opacity="0.16" stroke="#d4af37" stroke-opacity="0.45"/>
+  <text x="245" y="274" text-anchor="middle" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" font-weight="700" fill="#f1d279">রাজনৈতিক</text>
+
+  <text x="80" y="486" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="86" font-weight="800" fill="url(#goldantiautocracymovement)">১৯৮০-এর দশক</text>
+
+    <text x="80" y="576" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">স্বৈরাচার বিরোধী</text>
+    <text x="80" y="638" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">গণআন্দোলনের নেতৃত্ব</text>
+    <text x="80" y="700" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">(১৯৮০-এর দশক)</text>
+
+  <line x1="80" y1="760" x2="1120" y2="760" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="80" y="812" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" fill="#ffffff" fill-opacity="0.55">প্রতীকী চিত্র · মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন</text>
+  <text x="1120" y="812" text-anchor="end" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="24" font-weight="700" fill="#d4af37" letter-spacing="3">খালেদা জিয়া আর্কাইভ</text>
+</svg>

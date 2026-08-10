@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080" role="img" aria-label="শহীদ প্রেসিডেন্ট জিয়াউর রহমানের সাথে একটি বিরল মুহূর্ত">
+  <title>শহীদ প্রেসিডেন্ট জিয়াউর রহমানের সাথে একটি বিরল মুহূর্ত</title>
+  <desc>প্রতীকী চিত্র — মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন।</desc>
+  <defs>
+    <linearGradient id="bgwithziaurrahman" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b1330"/>
+      <stop offset="55%" stop-color="#4a2049"/>
+      <stop offset="100%" stop-color="#120714"/>
+    </linearGradient>
+    <linearGradient id="goldwithziaurrahman" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8860b"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f1d279"/>
+    </linearGradient>
+    <radialGradient id="orbwithziaurrahman" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="veilwithziaurrahman" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#120714" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#120714" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1080" fill="url(#bgwithziaurrahman)"/>
+
+  <g transform="rotate(117 600 540)" opacity="0.16">
+    <circle cx="600" cy="540" r="300" fill="none" stroke="#d4af37" stroke-width="2"/>
+    <circle cx="600" cy="540" r="430" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+    <circle cx="600" cy="540" r="560" fill="none" stroke="#d4af37" stroke-width="1"/>
+    <line x1="0" y1="540" x2="1200" y2="540" stroke="#d4af37" stroke-width="1"/>
+    <line x1="600" y1="0" x2="600" y2="1080" stroke="#d4af37" stroke-width="1"/>
+  </g>
+
+  <circle cx="798" cy="294" r="360" fill="url(#orbwithziaurrahman)"/>
+  <rect y="520" width="1200" height="560" fill="url(#veilwithziaurrahman)"/>
+
+  <text x="80" y="185" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="140" opacity="0.92">🕯️</text>
+
+  <rect x="80" y="240" rx="26" ry="26" width="360" height="52" fill="#d4af37" fill-opacity="0.16" stroke="#d4af37" stroke-opacity="0.45"/>
+  <text x="260" y="274" text-anchor="middle" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" font-weight="700" fill="#f1d279">পারিবারিক</text>
+
+  <text x="80" y="666" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="86" font-weight="800" fill="url(#goldwithziaurrahman)">১৯৭০-এর দশক</text>
+
+    <text x="80" y="756" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">শহীদ প্রেসিডেন্ট জিয়াউর</text>
+    <text x="80" y="818" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">রহমানের সাথে একটি বিরল</text>
+    <text x="80" y="880" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">মুহূর্ত</text>
+
+  <line x1="80" y1="940" x2="1120" y2="940" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="80" y="992" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" fill="#ffffff" fill-opacity="0.55">প্রতীকী চিত্র · মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন</text>
+  <text x="1120" y="992" text-anchor="end" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="24" font-weight="700" fill="#d4af37" letter-spacing="3">খালেদা জিয়া আর্কাইভ</text>
+</svg>

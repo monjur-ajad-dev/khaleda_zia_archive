@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080" role="img" aria-label="২০০১ সালের নির্বাচনী বিজয় মিছিল">
+  <title>২০০১ সালের নির্বাচনী বিজয় মিছিল</title>
+  <desc>প্রতীকী চিত্র — মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন।</desc>
+  <defs>
+    <linearGradient id="bgvictoryrally2001" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221a09"/>
+      <stop offset="55%" stop-color="#3d3116"/>
+      <stop offset="100%" stop-color="#0f0b03"/>
+    </linearGradient>
+    <linearGradient id="goldvictoryrally2001" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8860b"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f1d279"/>
+    </linearGradient>
+    <radialGradient id="orbvictoryrally2001" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="veilvictoryrally2001" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f0b03" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0f0b03" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1080" fill="url(#bgvictoryrally2001)"/>
+
+  <g transform="rotate(62 600 540)" opacity="0.16">
+    <circle cx="600" cy="540" r="300" fill="none" stroke="#d4af37" stroke-width="2"/>
+    <circle cx="600" cy="540" r="430" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+    <circle cx="600" cy="540" r="560" fill="none" stroke="#d4af37" stroke-width="1"/>
+    <line x1="0" y1="540" x2="1200" y2="540" stroke="#d4af37" stroke-width="1"/>
+    <line x1="600" y1="0" x2="600" y2="1080" stroke="#d4af37" stroke-width="1"/>
+  </g>
+
+  <circle cx="453" cy="329" r="360" fill="url(#orbvictoryrally2001)"/>
+  <rect y="520" width="1200" height="560" fill="url(#veilvictoryrally2001)"/>
+
+  <text x="80" y="185" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="140" opacity="0.92">🗳️</text>
+
+  <rect x="80" y="240" rx="26" ry="26" width="330" height="52" fill="#d4af37" fill-opacity="0.16" stroke="#d4af37" stroke-opacity="0.45"/>
+  <text x="245" y="274" text-anchor="middle" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" font-weight="700" fill="#f1d279">ঐতিহাসিক</text>
+
+  <text x="80" y="728" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="86" font-weight="800" fill="url(#goldvictoryrally2001)">২০০১</text>
+
+    <text x="80" y="818" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">২০০১ সালের নির্বাচনী বিজয়</text>
+    <text x="80" y="880" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="48" font-weight="700" fill="#ffffff">মিছিল</text>
+
+  <line x1="80" y1="940" x2="1120" y2="940" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="80" y="992" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="26" fill="#ffffff" fill-opacity="0.55">প্রতীকী চিত্র · মূল আলোকচিত্র সংযোজন প্রক্রিয়াধীন</text>
+  <text x="1120" y="992" text-anchor="end" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Shonar Bangla','Vrinda','Segoe UI',sans-serif" font-size="24" font-weight="700" fill="#d4af37" letter-spacing="3">খালেদা জিয়া আর্কাইভ</text>
+</svg>
