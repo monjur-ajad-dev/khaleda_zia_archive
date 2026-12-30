@@ -54,7 +54,14 @@ const GalleryPage = () => {
                                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-6 sm:p-8">
-                                    <span className="text-gold font-black text-xs uppercase tracking-widest mb-2 block">{getCategoryName(img.category)}</span>
+                                    <div className="flex items-center justify-between gap-2 mb-2">
+                                        <span className="text-gold font-black text-xs uppercase tracking-widest">{getCategoryName(img.category)}</span>
+                                        {img.period && (
+                                            <span className="rounded-full bg-white/15 px-3 py-0.5 text-[11px] font-bold text-white backdrop-blur-sm">
+                                                {img.period}
+                                            </span>
+                                        )}
+                                    </div>
                                     <h3 className="text-white text-lg sm:text-2xl font-black leading-tight">{img.title}</h3>
                                 </div>
                             </div>
