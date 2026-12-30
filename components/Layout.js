@@ -1,19 +1,16 @@
 // components/Layout.js
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import Header from './Header';
 import Footer from './Footer';
+import SaleModal from './SaleModal';
 import Head from 'next/head';
 import { siteMeta, buildPageTitle } from '../data';
 
 const Layout = ({ title, description, children }) => {
-    const [isLoaded, setIsLoaded] = useState(false);
+    const [saleModalSignal, setSaleModalSignal] = useState(0);
 
     const pageTitle = buildPageTitle(title);
     const pageDescription = description || siteMeta.description;
-
-    useEffect(() => {
-        setIsLoaded(true);
-    }, []);
 
     return (
         <div className="min-h-screen bg-white">
@@ -29,12 +26,14 @@ const Layout = ({ title, description, children }) => {
                 <link rel="icon" href={siteMeta.favicon} />
             </Head>
 
-            <div className={`transition-opacity duration-[1200ms] ease-in-out ${isLoaded ? 'opacity-100' : 'opacity-0'}`}>
-                <Header />
+            <SaleModal forceOpenSignal={saleModalSignal} />
+
+            <div>
+                <Header onOpenSaleModal={() => setSaleModalSignal((n) => n + 1)} />
                 <main className="min-h-screen">
                     {children}
                 </main>
-                <Footer />
+                <Footer onOpenSaleModal={() => setSaleModalSignal((n) => n + 1)} />
             </div>
         </div>
     );

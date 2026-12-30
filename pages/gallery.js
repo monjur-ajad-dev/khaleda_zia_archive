@@ -14,29 +14,30 @@ const GalleryPage = () => {
             description="বেগম খালেদা জিয়ার দুর্লভ আলোকচিত্র এবং ঐতিহাসিক ভিডিও আর্কাইভ।"
         >
             {/* Gallery Hero */}
-            <section className="pt-32 pb-20 bg-slate-50 border-b border-slate-200">
+            <section className="pt-28 sm:pt-32 pb-14 sm:pb-20 bg-slate-50 border-b border-slate-200">
                 <div className="container text-center">
-                    <h1 className="text-4xl md:text-6xl font-black mb-8 animate-in fade-in slide-in-from-top-10 duration-700">
+                    <h1 className="text-3xl sm:text-4xl md:text-6xl font-black mb-6 sm:mb-8">
                         {galleryIntro.heading} <span className="gold-gradient-text">{galleryIntro.headingHighlight}</span>
                     </h1>
-                    <p className="max-w-2xl mx-auto text-xl text-slate-500 leading-relaxed">
+                    <p className="max-w-2xl mx-auto text-base sm:text-xl text-slate-500 leading-relaxed">
                         {galleryIntro.body}
                     </p>
                 </div>
             </section>
 
             {/* Filter Section */}
-            <section className="py-20 bg-white">
+            <section className="py-14 sm:py-20 bg-white">
                 <div className="container">
-                    <div className="flex flex-wrap justify-center gap-4 mb-20 animate-in fade-in duration-700">
+                    <div className="flex flex-wrap justify-center gap-2.5 sm:gap-4 mb-12 sm:mb-20">
                         {galleryCategories.map(cat => (
                             <button
                                 key={cat.id}
+                                type="button"
                                 onClick={() => setActiveCategory(cat.id)}
-                                className={`px-10 py-4 rounded-full font-black uppercase tracking-widest text-sm transition-all duration-500 active:scale-95 ${
+                                className={`px-5 py-2.5 sm:px-8 sm:py-3.5 rounded-full font-black uppercase tracking-wider text-xs sm:text-sm transition-all duration-300 active:scale-95 cursor-pointer ${
                                     activeCategory === cat.id
-                                    ? 'bg-royal text-white shadow-2xl -translate-y-1'
-                                    : 'bg-slate-100 text-slate-500 hover:bg-slate-200'
+                                    ? 'bg-royal text-white shadow-xl -translate-y-0.5'
+                                    : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                                 }`}
                             >
                                 {cat.name}
@@ -44,17 +45,17 @@ const GalleryPage = () => {
                         ))}
                     </div>
 
-                    <div className="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+                    <div className="columns-1 md:columns-2 lg:columns-3 gap-6 sm:gap-8 space-y-6 sm:space-y-8">
                         {filteredImages.map((img) => (
-                            <div key={img.id} className="break-inside-avoid relative group rounded-[40px] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-700 border border-slate-100">
+                            <div key={img.id} className="break-inside-avoid relative group rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 border border-slate-100">
                                 <img
                                     src={img.src}
                                     alt={img.title}
-                                    className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                                 />
-                                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
-                                    <span className="text-gold font-black text-xs uppercase tracking-widest mb-3 block transform translate-y-4 transition-transform duration-500 group-hover:translate-y-0">{getCategoryName(img.category)}</span>
-                                    <h3 className="text-white text-2xl font-black transform translate-y-4 transition-transform duration-500 delay-100 group-hover:translate-y-0 leading-tight">{img.title}</h3>
+                                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-6 sm:p-8">
+                                    <span className="text-gold font-black text-xs uppercase tracking-widest mb-2 block">{getCategoryName(img.category)}</span>
+                                    <h3 className="text-white text-lg sm:text-2xl font-black leading-tight">{img.title}</h3>
                                 </div>
                             </div>
                         ))}

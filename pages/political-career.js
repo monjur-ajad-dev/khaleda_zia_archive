@@ -18,37 +18,37 @@ const PoliticalCareerPage = () => {
             description="বেগম খালেদা জিয়ার বর্ণাঢ্য রাজনৈতিক জীবন এবং সংগ্রামের ইতিহাস।"
         >
             {/* Career Hero */}
-            <section className="pt-32 pb-20 bg-slate-50 border-b border-slate-200">
+            <section className="pt-28 sm:pt-32 pb-14 sm:pb-20 bg-slate-50 border-b border-slate-200">
                 <div className="container text-center">
-                    <h1 className="text-4xl md:text-6xl font-black mb-8 animate-in fade-in slide-in-from-top-10 duration-700">
+                    <h1 className="text-3xl sm:text-4xl md:text-6xl font-black mb-6 sm:mb-8">
                         {careerIntro.heading} <span className="gold-gradient-text">{careerIntro.headingHighlight}</span>
                     </h1>
-                    <p className="max-w-3xl mx-auto text-xl text-slate-500 leading-relaxed">
+                    <p className="max-w-3xl mx-auto text-base sm:text-xl text-slate-500 leading-relaxed">
                         {careerIntro.body}
                     </p>
                 </div>
             </section>
 
             {/* Timeline Section */}
-            <section className="py-24 bg-white overflow-hidden">
+            <section className="py-16 sm:py-24 bg-white overflow-hidden">
                 <div className="container relative">
                     {/* Vertical Line */}
                     <div className="absolute left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-royal via-gold to-royal -translate-x-1/2 hidden md:block"></div>
 
-                    <div className="space-y-24">
+                    <div className="space-y-10 sm:space-y-16 md:space-y-24">
                         {careerTimeline.map((item, idx) => (
-                            <div key={`${item.year}-${item.title}`} className={`relative flex flex-col md:flex-row items-center gap-12 md:gap-20 ${idx % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
+                            <div key={`${item.year}-${item.title}`} className={`relative flex flex-col md:flex-row items-center gap-8 md:gap-20 ${idx % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
                                 {/* Connector Dot */}
                                 <div className="absolute left-1/2 top-8 w-6 h-6 bg-white border-4 border-gold rounded-full -translate-x-1/2 z-10 hidden md:block shadow-[0_0_20px_rgba(212,175,55,0.5)]"></div>
 
-                                <div className="w-full md:w-1/2 animate-in fade-in slide-in-from-bottom-10 duration-700">
-                                    <div className="p-8 md:p-12 bg-white rounded-[40px] border border-slate-100 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
-                                        <div className="flex justify-between items-center mb-8">
-                                            <span className="text-4xl font-black gold-gradient-text">{item.year}</span>
-                                            <span className="w-16 h-16 rounded-2xl bg-slate-50 flex items-center justify-center text-3xl shadow-inner">{item.icon}</span>
+                                <div className="w-full md:w-1/2">
+                                    <div className="p-6 sm:p-8 md:p-12 bg-white rounded-[28px] sm:rounded-[40px] border border-slate-100 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                                        <div className="flex justify-between items-center mb-6 sm:mb-8">
+                                            <span className="text-3xl sm:text-4xl font-black gold-gradient-text">{item.year}</span>
+                                            <span className="w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-slate-50 flex items-center justify-center text-2xl sm:text-3xl shadow-inner">{item.icon}</span>
                                         </div>
-                                        <h3 className="text-2xl md:text-3xl font-black mb-6 text-slate-900">{item.title}</h3>
-                                        <p className="text-lg text-slate-500 leading-relaxed font-medium">
+                                        <h3 className="text-xl sm:text-2xl md:text-3xl font-black mb-4 sm:mb-6 text-slate-900">{item.title}</h3>
+                                        <p className="text-base sm:text-lg text-slate-500 leading-relaxed font-medium">
                                             {item.desc}
                                         </p>
                                     </div>

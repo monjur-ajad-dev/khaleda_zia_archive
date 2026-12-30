@@ -30,39 +30,51 @@ const BiographyPage = () => {
             description="বেগম খালেদা জিয়ার পূর্ণাঙ্গ জীবনী - জন্ম থেকে মহাপ্রয়াণ পর্যন্ত এক ঐতিহাসিক পরিক্রমা।"
         >
             {/* Header Section */}
-            <div className="pt-32 pb-16 bg-slate-50 border-b border-slate-200">
+            <div className="pt-28 sm:pt-32 pb-12 sm:pb-16 bg-slate-50 border-b border-slate-200">
                 <div className="container">
                     <div className="max-w-4xl">
-                        <h1 className="text-4xl md:text-6xl font-black mb-6">
+                        <h1 className="text-3xl sm:text-4xl md:text-6xl font-black mb-5 sm:mb-6">
                             {biographyIntro.heading} <span className="gold-gradient-text">{biographyIntro.headingHighlight}</span>
                         </h1>
-                        <p className="text-xl text-slate-500 leading-relaxed">
+                        <p className="text-base sm:text-xl text-slate-500 leading-relaxed">
                             {biographyIntro.body}
                         </p>
+                    </div>
+                    {/* Mobile Quick Navigation */}
+                    <div className="mt-8 flex lg:hidden gap-2 overflow-x-auto pb-2">
+                        {tableOfContents.map((item) => (
+                            <a
+                                key={item.id}
+                                href={`#${item.id}`}
+                                className="shrink-0 rounded-full bg-white border border-slate-200 px-4 py-2 text-xs font-bold text-slate-700 no-underline hover:border-royal hover:text-royal transition-colors"
+                            >
+                                {item.title}
+                            </a>
+                        ))}
                     </div>
                 </div>
             </div>
 
-            <div className="py-20 bg-white">
+            <div className="py-12 sm:py-20 bg-white">
                 <div className="container">
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
                         {/* Main Content */}
                         <div className="lg:col-span-8 space-y-12">
                             {biographySections.map((section) => (
                                 <section key={section.id} id={section.id} className="scroll-mt-32 animate-in fade-in duration-700">
-                                    <div className="p-8 md:p-12 bg-white rounded-[40px] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500">
-                                        <h2 className="text-3xl font-black mb-8 text-slate-900 flex items-center gap-4">
-                                            <span className="w-12 h-1.5 bg-royal rounded-full"></span>
+                                    <div className="p-6 sm:p-8 md:p-12 bg-white rounded-[28px] sm:rounded-[40px] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500">
+                                        <h2 className="text-2xl sm:text-3xl font-black mb-6 sm:mb-8 text-slate-900 flex items-center gap-3 sm:gap-4">
+                                            <span className="w-8 sm:w-12 h-1.5 bg-royal rounded-full shrink-0"></span>
                                             {section.title}
                                         </h2>
 
                                         {section.image && (
-                                            <div className="mb-10 rounded-3xl overflow-hidden shadow-2xl">
-                                                <img src={section.image} alt={section.title} className="w-full h-[450px] object-cover transition-transform duration-700 hover:scale-105" />
+                                            <div className="mb-8 sm:mb-10 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl">
+                                                <img src={section.image} alt={section.title} className="w-full h-[240px] sm:h-[360px] md:h-[450px] object-cover transition-transform duration-700 hover:scale-105" />
                                             </div>
                                         )}
 
-                                        <p className="text-xl leading-loose text-slate-600 whitespace-pre-line font-medium">
+                                        <p className="text-base sm:text-lg md:text-xl leading-relaxed sm:leading-loose text-slate-600 whitespace-pre-line font-medium">
                                             {section.content}
                                         </p>
                                     </div>

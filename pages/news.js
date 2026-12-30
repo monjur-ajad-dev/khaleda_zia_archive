@@ -1,4 +1,5 @@
 // pages/news.js
+import { useState } from 'react';
 import Layout from '../components/Layout';
 import { newsIntro, newsPagination, newsletter, sortedNews } from '../data';
 
@@ -7,6 +8,7 @@ const toBanglaDigits = (value) =>
     String(value).replace(/\d/g, (digit) => '০১২৩৪৫৬৭৮৯'[Number(digit)]);
 
 const NewsPage = () => {
+    const [expandedSlug, setExpandedSlug] = useState(null);
     const pageNumbers = Array.from({ length: newsPagination.totalPages }, (_, i) => i + 1);
 
     return (
@@ -46,11 +48,20 @@ const NewsPage = () => {
                                         <h2 className="text-2xl md:text-3xl font-black mb-6 text-slate-900 group-hover:text-royal transition-colors leading-tight">
                                             {news.title}
                                         </h2>
-                                        <p className="text-lg text-slate-500 leading-relaxed mb-8">
+                                        <p className="text-base sm:text-lg text-slate-500 leading-relaxed mb-6 sm:mb-8">
                                             {news.excerpt}
                                         </p>
-                                        <button className="flex items-center gap-3 text-royal font-black uppercase tracking-widest text-sm hover:gap-6 transition-all no-underline">
-                                            বিস্তারিত পড়ুন <span className="text-xl">→</span>
+                                        {expandedSlug === news.slug && (
+                                            <div className="mb-6 rounded-2xl bg-slate-50 border border-slate-200/70 p-4 text-sm text-slate-600 leading-relaxed">
+                                                এই ঐতিহাসিক সংবাদ প্রতিবেদনটি আর্কাইভের {news.category} বিভাগে সংরক্ষিত রয়েছে (তারিখ: {news.date})। পূর্ণাঙ্গ দলিল ও গবেষণার জন্য আর্কাইভের সাথে যুক্ত থাকুন।
+                                            </div>
+                                        )}
+                                        <button
+                                            type="button"
+                                            onClick={() => setExpandedSlug(expandedSlug === news.slug ? null : news.slug)}
+                                            className="flex items-center gap-3 text-royal font-black uppercase tracking-widest text-sm hover:gap-6 transition-all no-underline bg-transparent border-none p-0 cursor-pointer"
+                                        >
+                                            {expandedSlug === news.slug ? 'সংক্ষিপ্ত করুন' : 'বিস্তারিত পড়ুন'} <span className="text-xl">{expandedSlug === news.slug ? '↑' : '→'}</span>
                                         </button>
                                     </div>
                                 </div>
